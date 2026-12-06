@@ -1,0 +1,30 @@
+1	Computer Networking: A Top-Down Approach	Essential
+
+2	The Linux Command Line	Essential
+
+3	Penetration Testing – Georgia Weidman	Essential
+
+4	The Web Application Hacker's Handbook	Essential
+
+5	Hacking: The Art of Exploitation	Advanced
+
+6	Black Hat Python	Advanced
+
+7	Real-World Bug Hunting	Intermediate :- Order Ho chuka hai 
+
+8	Blue Team Handbook	SOC
+
+9	Practical Malware Analysis	Advanced
+
+10	Alice and Bob Learn Application Security	Engineering
+
+
+
+Phase 1 — Understand yourself
+Emotional Intelligence
+
+Phase 2 — Understand other people
+The Laws of Human Nature
+
+Phase 3 — Understand the human mind
+Thinking, Fast and Slow
